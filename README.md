@@ -11,3 +11,10 @@ Building | Twarjenje
 Run
 
     ./gradlew build
+
+Check / Setup supported Java version like this:
+
+```bash
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/
+```
+
